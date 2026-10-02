@@ -2,15 +2,15 @@ import { Code2, Brain, Bot, Server, type LucideIcon } from 'lucide-react';
 
 export const personal = {
   name: 'Niharika Javvaji',
-  title: 'Software Engineer | Machine Learning and Generative AI Engineer',
-  shortTitle: 'Software Engineer | ML and Generative AI Engineer',
+  title: 'Software Engineer | Machine Learning, Deep Learning, Generative AI & Agentic AI',
+  shortTitle: 'Software Engineer | ML, Deep Learning & Generative AI',
   location: 'Hyderabad, India',
   email: 'niharikajavvaji5@gmail.com',
-  phone: '+91 8340863874',
-  resumeUrl: './Niharika_Javvaji_Resume_Latest.pdf?v=2',
+  phone: '(+91) 8340863874',
+  resumeUrl: './Niharika_Javvaji_Resume_Latest.pdf?v=3',
   socials: {
     linkedin: 'https://www.linkedin.com/in/niharika-javvaji-10b656193?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    github: '#',
+    github: 'https://github.com/niharikajavvaji',
   },
 };
 
@@ -26,9 +26,9 @@ export const navLinks = [
 
 export const stats = [
   { value: '3.8+', label: 'Years of Experience' },
-  { value: '7+', label: 'AI and Machine Learning Projects' },
-  { value: '14%', label: 'Improvement in ROC-AUC' },
-  { value: '300 to 400', label: 'Statements Processed per Minute' },
+  { value: '300–400', label: 'Statements Processed / Min' },
+  { value: '14%', label: 'ROC-AUC Improvement' },
+  { value: '17%', label: 'Gini Coefficient Increase' },
 ];
 
 export interface ExperienceProject {
@@ -47,10 +47,10 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
-    company: 'Capgemini Technology Services Pvt. Ltd.',
+    company: 'CAPGEMINI TECHNOLOGIES SERVICE Pvt. Ltd.',
     role: 'Software Engineer',
     location: 'Hyderabad, India',
-    duration: 'December 2022 to Present',
+    duration: 'Dec 2022 - Present',
     client: 'RBC',
     projects: [
       {
@@ -59,16 +59,16 @@ export const experience: ExperienceItem[] = [
           'Designed credit risk scoring models using bank statement, credit bureau, and Days Past Due (DPD) data to accurately assess customer creditworthiness.',
           'Optimized a high-throughput scoring pipeline processing 300–400 bank statements per minute, reducing end-to-end runtime by 10%.',
           'Built and enhanced Savings Account (SA) and Current Account (CA) scoring models, improving ROC-AUC by up to 14% and Gini coefficient by up to 17% through feature engineering and model optimization.',
-          'Developed a New-to-Credit (NTC) machine learning model using alternative financial and transaction data, achieving a ROC-AUC of 0.82 and Gini coefficient of 0.64, while supporting model validation, model deployment, and data pipeline optimization.',
+          'Developed a New-to-Credit (NTC) ML model using alternative financial and transaction data, achieving a ROC-AUC of 0.82 and Gini coefficient of 0.64, while supporting model validation, deployment, and monitoring and optimizing of production data pipelines.',
         ],
       },
       {
         title: 'LLM-Powered Enterprise Document Intelligence System',
         points: [
-          'Contributed to an LLM-powered Enterprise Knowledge Assistant using RAG, LangChain, Gemini, ChromaDB, and Hugging Face embeddings for intelligent enterprise document search and Q&A.',
+          'Contributed to an LLM-powered Enterprise Knowledge Assistant using RAG, LangChain, ChromaDB, and Hugging Face embeddings for intelligent enterprise document search and Q&A.',
           'Collaborated with senior engineers on the AI architecture and end-to-end RAG pipeline, including document ingestion, chunking, embeddings, vector storage, retrieval, and response generation.',
-          'Implemented semantic search, contextual retrieval, and reranking to improve the relevance of information provided to the LLM.',
-          'Added source citations, hallucination prevention, prompt engineering, and response validation to improve answer reliability, traceability, and factual grounding.',
+          'Implemented semantic search, contextual retrieval, and reranking to improve LLM relevance, retrieval quality, and response performance.',
+          'Added source citations, hallucination prevention, prompt engineering, response validation to improve answer reliability, traceability, and factual grounding.',
         ],
       },
     ],
@@ -84,102 +84,96 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'AI-Powered Regulatory and Tax Compliance Assistant',
+    title: 'AI-Powered Regulatory & Tax Compliance Assistant using LangGraph, RAG & Agentic AI',
     description:
-      'Developed an AI-powered regulatory compliance assistant using LangGraph, Retrieval-Augmented Generation, and Agentic AI to answer questions from government regulations and policy documents. Implemented FAISS, Hugging Face BGE embeddings, reranking, source citations, hallucination prevention, and intelligent tool routing to generate accurate and explainable responses.',
+      'Developed an AI-powered regulatory compliance assistant using LangGraph and RAG to answer queries from government regulations and policy documents. Implemented FAISS, Hugging Face BGE embeddings, reranking, source citations, hallucination prevention, and intelligent tool routing for accurate, explainable responses.',
     technologies: [
       'Python',
       'LangGraph',
-      'LangChain',
+      'RAG',
+      'Agentic AI',
       'FAISS',
       'Hugging Face BGE Embeddings',
-      'Retrieval-Augmented Generation',
-      'Agentic AI',
+      'Reranking',
     ],
     features: [
-      'Regulation and policy document retrieval',
-      'Source-backed answers',
-      'Intelligent tool routing',
-      'Reranking for improved relevance',
-      'Hallucination prevention',
-      'Explainable AI responses',
+      'Query answering from government regulations & policy documents',
+      'FAISS & Hugging Face BGE embeddings',
+      'Reranking & source citations for relevance',
+      'Hallucination prevention & intelligent tool routing',
+      'Accurate and explainable AI responses',
     ],
   },
   {
     title: 'LLM-Powered Retail Sales Analytics Chatbot',
     description:
-      'Developed a conversational retail sales analytics chatbot that allows retail managers and business analysts to explore sales information using natural language. The system helps users monitor sales performance, identify top-selling products, analyze customer purchasing trends, and evaluate promotional campaign effectiveness.',
+      'Developed an LLM-powered retail sales analytics chatbot using Python, SQLite, Gradio, and Groq LLM enabling retail managers and business analysts to monitor sales performance, identify top-selling products, analyze customer purchasing trends.',
     technologies: [
       'Python',
       'SQLite',
       'Gradio',
       'Groq LLM',
-      'Natural Language Processing',
+      'LLM',
     ],
     features: [
-      'Conversational sales analysis',
-      'Product performance tracking',
+      'Conversational retail sales analytics',
+      'Sales performance monitoring',
+      'Top-selling product identification',
       'Customer purchasing trend analysis',
-      'Promotional campaign evaluation',
-      'Business-friendly analytics interface',
     ],
   },
   {
-    title: 'Hourly Traffic Volume Forecasting System',
+    title: 'Hourly Traffic Volume Forecasting System | Uber Mentor-Led Internship',
     description:
-      'Developed an hourly time-series traffic forecasting model during an Uber mentor-led internship program. Engineered temporal features and tuned XGBoost and Scikit-learn models to predict junction traffic volume using historical traffic data. The model achieved a 15 to 20% reduction in forecasting error measured using RMSE and MAE. The solution can be integrated into smart city platforms to improve dynamic traffic signal timing and support real-time navigation rerouting.',
+      'Developed an hourly time-series traffic forecasting model during an Uber mentor-led internship program. Engineered temporal features and tuned XGBoost models using Scikit-learn to predict junction volume from historical traffic logs. Achieved a 15–20% reduction in forecasting error (RMSE/MAE) with potential integration into smart city platforms to optimize dynamic traffic signal timing and power real-time navigation rerouting.',
     technologies: [
       'Python',
-      'XGBoost',
       'Scikit-learn',
+      'XGBoost',
       'Time-Series Forecasting',
       'Feature Engineering',
     ],
     features: [
-      'Hourly traffic volume prediction',
-      'Temporal feature engineering',
-      'XGBoost model tuning',
-      'RMSE and MAE evaluation',
-      'Smart city integration potential',
+      'Hourly time-series traffic volume forecasting',
+      'Temporal feature engineering & XGBoost model tuning',
+      '15–20% reduction in forecasting error (RMSE/MAE)',
+      'Smart city integration for signal timing & navigation rerouting',
     ],
   },
   {
     title: 'BERT-Based Abstractive Text Summarization',
     description:
-      'Developed a Natural Language Processing application that generates concise and context-aware summaries using a BERT-based transformer model. Implemented text preprocessing, tokenization, model fine-tuning, and ROUGE-based evaluation. The application can condense lengthy reports, articles, and business documents into shorter and more readable summaries.',
+      'Developed an NLP application to generate concise summaries using a BERT-based transformer model. Implemented text preprocessing, tokenization, and model fine-tuning, evaluating performance with ROUGE metrics to produce coherent and context-aware summaries. This can automatically condense lengthy reports, articles, business documents into concise summaries.',
     technologies: [
       'Python',
       'BERT',
-      'Hugging Face Transformers',
-      'Natural Language Processing',
-      'ROUGE',
+      'Transformers',
+      'NLP',
+      'ROUGE Metrics',
     ],
     features: [
-      'Abstractive text summarization',
-      'Transformer model fine-tuning',
-      'Automated document condensation',
-      'ROUGE-based performance evaluation',
-      'Context-aware summary generation',
+      'Abstractive text summarization using BERT transformer model',
+      'Text preprocessing & tokenization',
+      'Model fine-tuning & ROUGE metric evaluation',
+      'Automatic condensation of lengthy reports, articles & business documents',
     ],
   },
   {
-    title: 'Dog Emotion Recognition Using MobileNet',
+    title: 'Dog Emotion Recognition using MobileNet and Transfer Learning',
     description:
-      'Developed a canine emotion recognition system using Convolutional Neural Networks, MobileNet, and transfer learning to identify emotions from dog facial images. Implemented image preprocessing, data augmentation, model fine-tuning, and performance evaluation. The solution was designed for potential integration with robotic and smart pet-care systems for real-time emotion monitoring and responsive interaction.',
+      'Developed a canine emotion recognition system using CNN, MobileNet, and transfer learning to recognize emotions from facial images. Implemented image preprocessing, data augmentation, CNN fine-tuning, and performance evaluation to improve classification accuracy designed for integration with robotic and smart pet-care systems to enable real-time emotion monitoring and responsive pet interaction.',
     technologies: [
       'Python',
-      'TensorFlow',
       'CNN',
       'MobileNet',
       'Transfer Learning',
       'Computer Vision',
     ],
     features: [
-      'Dog facial emotion classification',
-      'Image preprocessing',
-      'Data augmentation',
-      'Transfer learning',
-      'Potential real-time pet monitoring',
+      'Canine emotion recognition from facial images',
+      'Image preprocessing & data augmentation',
+      'CNN fine-tuning & performance evaluation',
+      'Real-time emotion monitoring for robotic & smart pet-care systems',
     ],
   },
 ];
@@ -192,72 +186,89 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: 'Programming and Data',
+    title: 'Programming & Data',
     icon: Code2,
-    skills: ['Python', 'Java', 'C', 'SQL', 'MySQL', 'NumPy', 'Pandas'],
+    skills: [
+      'Python',
+      'Java',
+      'C',
+      'SQL (MySQL)',
+      'NumPy',
+      'Pandas',
+      'Data Preprocessing',
+      'Feature Engineering',
+    ],
   },
   {
-    title: 'Machine Learning and Deep Learning',
+    title: 'Machine Learning & Deep Learning',
     icon: Brain,
     skills: [
       'Machine Learning',
       'Deep Learning',
       'Scikit-learn',
-      'TensorFlow',
       'PyTorch',
-      'Natural Language Processing',
+      'TensorFlow',
+      'NLP',
       'Computer Vision',
-      'Feature Engineering',
-      'Model Evaluation',
       'MLflow',
+      'Model Validation',
+      'Deployment',
+      'Monitoring',
     ],
   },
   {
-    title: 'Generative AI and LLMs',
+    title: 'Generative AI & LLMs',
     icon: Bot,
     skills: [
       'LangChain',
       'LangGraph',
-      'Retrieval-Augmented Generation',
-      'Model Context Protocol',
+      'Retrieval-Augmented Generation (RAG)',
+      'Model Context Protocol (MCP)',
       'CrewAI',
       'AutoGen',
       'Hugging Face Transformers',
       'Ollama',
       'FAISS',
-      'Agentic AI',
+      'Prompt Engineering',
+      'LLM Evaluation',
+      'AI Agents',
+      'Tool Calling',
+      'Guardrails',
     ],
   },
   {
-    title: 'Backend and Cloud',
+    title: 'Backend & Cloud',
     icon: Server,
     skills: [
       'FastAPI',
       'Flask',
-      'REST APIs',
       'Docker',
-      'Amazon Web Services',
+      'REST APIs',
+      'AWS',
       'Git',
       'GitHub',
+      'CI/CD',
+      'Scalable Inference',
+      'Logging & Monitoring',
     ],
   },
 ];
 
 export const education = [
   {
-    degree: 'Bachelor of Technology in Computer Science and Engineering',
-    institution: "St. Peter's Engineering College",
-    duration: '2018 to 2022',
+    degree: 'Bachelor of Technology ( B. Tech, CSE)',
+    institution: "St. Peter’s Engineering College",
+    duration: '2018 - 2022',
   },
   {
     degree: 'Intermediate',
-    institution: 'Sri Chaitanya Junior College',
-    duration: '2016 to 2018',
+    institution: 'Sri Chaitanya Jr College',
+    duration: '2016 - 2018',
   },
   {
     degree: 'Secondary School',
     institution: 'K.V.M Talent High School',
-    duration: 'Completed: 2016',
+    duration: '2016',
   },
 ];
 
@@ -282,9 +293,9 @@ export const certifications: Certification[] = [
     credentialUrl: '#',
   },
   {
-    title: 'Professional Certificate Program in AI and Data Science',
+    title: 'Professional Certificate Program in AI & Data Science',
     issuer: 'upGrad',
-    platform: 'In association with PwC Academy',
+    platform: 'in association with PwC Academy',
     credentialUrl: '#',
   },
   {
@@ -296,13 +307,14 @@ export const certifications: Certification[] = [
 ];
 
 export const aboutParagraphs = [
-  'I am a Software Engineer with over 3.8 years of experience designing and deploying Machine Learning, Deep Learning, and Agentic AI solutions. My work focuses on developing intelligent systems that solve practical business problems and deliver measurable results.',
-  'I have hands-on experience with Python, SQL, Pandas, NumPy, Scikit-learn, LangChain, LangGraph, Retrieval-Augmented Generation, and modern AI development frameworks. I have worked on credit risk modeling, enterprise document intelligence, regulatory compliance assistants, retail analytics chatbots, computer vision systems, and time-series forecasting.',
-  'I enjoy learning emerging AI technologies, collaborating with cross-functional teams, and turning complex ideas into scalable and dependable software solutions.',
+  'Software Engineer with 3.8+ years of experience designing and deploying scalable Machine Learning, Deep Learning, Generative AI, and Agentic AI solutions.',
+  'Proficient in Python, SQL, Pandas, NumPy, and Scikit-learn, with hands-on experience building ML models, production-oriented data pipelines, RAG systems, and LLM-powered applications.',
+  'Experienced in model deployment, monitoring, performance optimization, and AI solution development to address complex business problems and deliver measurable outcomes.',
 ];
 
 export const contactHeading = 'Let\u2019s Build Something Intelligent Together';
 export const contactDescription =
   'I am interested in opportunities involving Machine Learning, Generative AI, Agentic AI, data-driven applications, and scalable software development. Feel free to contact me to discuss a role, project, or collaboration.';
+
 
 
