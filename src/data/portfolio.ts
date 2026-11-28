@@ -7,7 +7,7 @@ export const personal = {
   location: 'Hyderabad, India',
   email: 'niharikajavvaji5@gmail.com',
   phone: '(+91) 8340863874',
-  resumeUrl: './Niharika_Javvaji_Resume_Latest.pdf?v=3',
+  resumeUrl: './Niharika_Javvaji_Resume_Latest.pdf?v=4',
   socials: {
     linkedin: 'https://www.linkedin.com/in/niharika-javvaji-10b656193?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     github: 'https://github.com/niharikajavvaji',
@@ -25,7 +25,7 @@ export const navLinks = [
 ];
 
 export const stats = [
-  { value: '3.8+', label: 'Years of Experience' },
+  { value: '4', label: 'Years of Experience' },
   { value: '300–400', label: 'Statements Processed / Min' },
   { value: '14%', label: 'ROC-AUC Improvement' },
   { value: '17%', label: 'Gini Coefficient Increase' },
@@ -63,12 +63,18 @@ export const experience: ExperienceItem[] = [
         ],
       },
       {
-        title: 'LLM-Powered Enterprise Document Intelligence System',
+        title: 'LLM-Powered Analytics Platform - Natural Language to SQL',
         points: [
-          'Contributed to an LLM-powered Enterprise Knowledge Assistant using RAG, LangChain, ChromaDB, and Hugging Face embeddings for intelligent enterprise document search and Q&A.',
-          'Collaborated with senior engineers on the AI architecture and end-to-end RAG pipeline, including document ingestion, chunking, embeddings, vector storage, retrieval, and response generation.',
-          'Implemented semantic search, contextual retrieval, and reranking to improve LLM relevance, retrieval quality, and response performance.',
-          'Added source citations, hallucination prevention, prompt engineering, response validation to improve answer reliability, traceability, and factual grounding.',
+          'Engineered an end-to-end LLM-powered analytics platform leveraging RAG based NL-to-SQL architecture, enabling business users to query enterprise databases through natural language without writing SQL; integrated schema-aware retrieval using metadata, column descriptions, data types, semantic search, and primary/foreign-key relationships to identify relevant tables, generate multi-table JOIN queries, execute SQL, and deliver analytical DataFrames and visualizations across complex schemas with 80+ columns.',
+          'Benchmarked and optimized the NL-to-SQL pipeline across 4 LLMs (LLaMA 3.1 8B, LLaMA 3.2 3B, GPT-3.5, and GPT-OSS 20B), systematically evaluating SQL generation accuracy, schema selection, JOIN correctness, prompt iterations, model regressions, SQL operation coverage, and edge cases to improve query reliability and strengthen production readiness.',
+        ],
+      },
+      {
+        title: 'Enterprise Employee Workflow Automation Agent',
+        points: [
+          'Built an internal employee productivity agent using LangGraph, Python, FastAPI, SQL, and RAG to automate HR/IT policy Q&A, leave balance lookups, timesheet submissions, and helpdesk ticketing.',
+          'Implemented Human-in-the-Loop (HITL) approval workflows via LangGraph checkpoints to gate write actions behind explicit user confirmation, backed by parameterized SQL tools, recursion guardrails, and audit logging.',
+          'Designed a two-tier caching strategy that serves static policy queries from a semantic cache while routing employee-specific database queries using JWT-authenticated employee IDs, deploying the containerized service via Docker and FastAPI with end-to-end execution tracing using Langsmith.',
         ],
       },
     ],
@@ -83,45 +89,6 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  {
-    title: 'AI-Powered Regulatory & Tax Compliance Assistant using LangGraph, RAG & Agentic AI',
-    description:
-      'Developed an AI-powered regulatory compliance assistant using LangGraph and RAG to answer queries from government regulations and policy documents. Implemented FAISS, Hugging Face BGE embeddings, reranking, source citations, hallucination prevention, and intelligent tool routing for accurate, explainable responses.',
-    technologies: [
-      'Python',
-      'LangGraph',
-      'RAG',
-      'Agentic AI',
-      'FAISS',
-      'Hugging Face BGE Embeddings',
-      'Reranking',
-    ],
-    features: [
-      'Query answering from government regulations & policy documents',
-      'FAISS & Hugging Face BGE embeddings',
-      'Reranking & source citations for relevance',
-      'Hallucination prevention & intelligent tool routing',
-      'Accurate and explainable AI responses',
-    ],
-  },
-  {
-    title: 'LLM-Powered Retail Sales Analytics Chatbot',
-    description:
-      'Developed an LLM-powered retail sales analytics chatbot using Python, SQLite, Gradio, and Groq LLM enabling retail managers and business analysts to monitor sales performance, identify top-selling products, analyze customer purchasing trends.',
-    technologies: [
-      'Python',
-      'SQLite',
-      'Gradio',
-      'Groq LLM',
-      'LLM',
-    ],
-    features: [
-      'Conversational retail sales analytics',
-      'Sales performance monitoring',
-      'Top-selling product identification',
-      'Customer purchasing trend analysis',
-    ],
-  },
   {
     title: 'Hourly Traffic Volume Forecasting System | Uber Mentor-Led Internship',
     description:
@@ -307,7 +274,7 @@ export const certifications: Certification[] = [
 ];
 
 export const aboutParagraphs = [
-  'Software Engineer with 3.8+ years of experience designing and deploying scalable Machine Learning, Deep Learning, Generative AI, and Agentic AI solutions.',
+  'Software Engineer with 4 years of experience designing and deploying scalable Machine Learning, Deep Learning, Generative AI, and Agentic AI solutions.',
   'Proficient in Python, SQL, Pandas, NumPy, and Scikit-learn, with hands-on experience building ML models, production-oriented data pipelines, RAG systems, and LLM-powered applications.',
   'Experienced in model deployment, monitoring, performance optimization, and AI solution development to address complex business problems and deliver measurable outcomes.',
 ];
